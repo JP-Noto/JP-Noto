@@ -1,3 +1,5 @@
+*[Français](README.fr.md) · **English***
+
 # Julien-Pierre Noto
 
 **ONDE AI R&D — applied research on human–AI working methods.**
