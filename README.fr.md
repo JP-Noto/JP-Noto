@@ -4,7 +4,7 @@
 
 **ONDE AI R&D — recherche appliquée sur les méthodes de travail humain–IA.**
 
-Vingt-cinq ans à vendre et à diriger dans la PME. Je ne viens pas d'un laboratoire.
+Vingt-cinq ans à vendre et à diriger des PME. Je ne viens pas d'un laboratoire.
 L'IA est devenue mon outil de travail quotidien en 2023 ; en juillet 2026, j'ai transformé cette pratique en corpus ouverts.
 
 ---
