@@ -35,8 +35,9 @@ Les corpus ci-dessous sont des tentatives sur ces trois points, écrites depuis 
 | [WORKING REFERENCE](https://github.com/JP-Noto/WORKING-REFERENCE) | Un corpus traité comme une fonction — un invariant et des variables, instanciées par une couche de référence |
 | [MYSTANCE](https://github.com/JP-Noto/MYSTANCE) | Régler la relation humain–IA : niveaux d'assistance, posture, templates verrouillés |
 | [SOUNDNESS](https://github.com/JP-Noto/SOUNDNESS) | Une extraction qui garde sa confiance : extrait distinct de la source, template qui s'enrichit, confiance portée par chaque enregistrement |
+| [VIGILANCE](https://github.com/JP-Noto/VIGILANCE) | L'économie de l'attention humaine : le contrôle par exception — des règles explicites du « normal », la vérification totale par le système, l'humain sur les seules exceptions |
 
-[**ONDE**](https://github.com/JP-Noto/ONDE) porte la méthode et le registre qui gouvernent les quatre.
+[**ONDE**](https://github.com/JP-Noto/ONDE) porte la méthode et le registre qui gouvernent les cinq.
 
 ---
 

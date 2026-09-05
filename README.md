@@ -35,8 +35,9 @@ The corpora below are attempts at those three, written from practice rather than
 | [WORKING REFERENCE](https://github.com/JP-Noto/WORKING-REFERENCE) | A corpus as a function — one invariant plus variables, instantiated by a reference layer |
 | [MYSTANCE](https://github.com/JP-Noto/MYSTANCE) | Tuning the human–AI relation: assistance levels, relational posture, locked templates |
 | [SOUNDNESS](https://github.com/JP-Noto/SOUNDNESS) | Extraction that keeps its trust: extract distinct from source, growing template, confidence carried by each record |
+| [VIGILANCE](https://github.com/JP-Noto/VIGILANCE) | The economy of human attention: control by exception — explicit rules of "normal", total verification by the system, the human on exceptions only |
 
-[**ONDE**](https://github.com/JP-Noto/ONDE) holds the method and the register that govern all four.
+[**ONDE**](https://github.com/JP-Noto/ONDE) holds the method and the register that govern all five.
 
 ---
 
