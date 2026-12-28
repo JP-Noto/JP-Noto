@@ -1,34 +1,34 @@
-*[Français](README.fr.md) · **English***
+***Français** · [English](README.en.md)*
 
 # Julien-Pierre Noto
 
-More than 20 years in management positions in small and mid-size companies. I have worked with AI since 2023, and I write down the method I draw from it.
+Plus de 20 ans à des postes de direction en PME. Je travaille avec l'IA depuis 2023, et j'écris la méthode que j'en tire.
 
-## The problem
+## Le problème
 
-A project carried out with AI starts well. Then it lasts. A decision made in the first month is contradicted in the third, a suggestion nobody validated has become the rule, and no one can say who chose what.
+Un projet mené avec l'IA démarre bien. Puis il dure. Une décision prise au premier mois est contredite au troisième, une suggestion que personne n'a validée est devenue la règle, et plus personne ne sait dire qui a choisi quoi.
 
-## My answer: LIVING REFERENCE
+## Ma réponse : LIVING REFERENCE
 
-What the AI produces is a proposal. It becomes a reference only once a person validates it, stating what is validated, within what scope and until when. One line is enough:
+Ce que produit l'IA est une proposition. Elle ne fait référence qu'après la validation d'une personne, qui dit ce qu'elle valide, dans quel périmètre et jusqu'à quand. Une ligne suffit :
 
 ```text
-[12-03] validated for this project, to revise when the site is redesigned:
-        home page v3; set aside: v2 (message unreadable on mobile)
+[12-03] validé pour ce projet, à revoir à la refonte du site :
+        page d'accueil v3 ; écarté : v2 (message illisible sur mobile)
 ```
 
-At the next step, the AI receives the latest validated decisions and what makes the identity of the project, not the whole history.
+À l'étape suivante, l'IA reçoit les dernières décisions validées et ce qui fait l'identité du projet, pas tout l'historique.
 
-The method is held in text and rules. It requires no software to install and no particular model. For a one-off request it is useless: a good prompt is enough.
+La méthode tient dans du texte et des règles. Elle ne demande ni logiciel à installer, ni modèle particulier. Pour une demande isolée, elle est inutile : un bon prompt suffit.
 
-| To | Read (in French) |
+| Pour | Lire |
 |---|---|
-| understand the idea | [validation, on one sheet](https://github.com/JP-Noto/LIVING-REFERENCE/blob/main/fiches/VALIDATION-UTILISATEUR.md) |
-| put it to work | [the specification](https://github.com/JP-Noto/LIVING-REFERENCE/blob/main/SPEC.md) |
-| see where it comes from | [lineage and sources](https://github.com/JP-Noto/LIVING-REFERENCE/blob/main/LINEAGE.md) |
+| comprendre l'idée | [la validation, en une fiche](https://github.com/JP-Noto/LIVING-REFERENCE/blob/main/fiches/VALIDATION-UTILISATEUR.md) |
+| la mettre en œuvre | [la spécification](https://github.com/JP-Noto/LIVING-REFERENCE/blob/main/SPEC.md) |
+| savoir d'où elle vient | [la filiation et les sources](https://github.com/JP-Noto/LIVING-REFERENCE/blob/main/LINEAGE.md) |
 
-## The setting
+## Le cadre
 
-LIVING REFERENCE comes from [ONDE AI R&D](https://github.com/JP-Noto/ONDE), my applied research project on working with AI. My conviction: AI in the service of the trade and its expertise, with the human at the center of the process.
+LIVING REFERENCE est issu d'[ONDE AI R&D](https://github.com/JP-Noto/ONDE/blob/main/README.fr.md), mon projet de recherche appliquée sur le travail avec l'IA. Ma conviction : l'IA au service du métier et de l'expertise, l'humain au centre du processus.
 
 **jp.noto@onde-ai.com** · [LinkedIn](https://www.linkedin.com/in/julien-pierre-noto)
